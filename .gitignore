@@ -1,0 +1,12 @@
+/build/
+/dist/
+/profiles/
+/memes_data/
+/src/data/piano_music/
+/src/data/*.sf2
+/imgui.ini
+.env
+.env.*
+*.user
+*.pfx
+*.p12
